@@ -1,0 +1,8 @@
+Ticket number: NMG-0047
+Affected User: Jane Cooper (jcooper@NMG.com)
+Issue Reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+Root cause: Jane was not in the correct OU group, so she was unable to access HR policy.
+Fix applied: I moved Jane to the correct OU group which is HR OU group.
+Verification: I was able to verify Jane was placed in the correct group by viewing and taking screen shots.
+Date resolved: 12/25/2026
+Resolved by: Trynesse Robinson
