@@ -29,3 +29,8 @@
 * Built NMG.com domain from scratch
 * Resolved a simulated support ticket that was improper authorization.
 * My progress was documented each day, providing step-by-step details of this process from start to finish.
+
+## Video Demonstration
+* This video explains what was built and configured a role-based Active Directory enviornment with HIPAA security consideration.
+
+* https://www.loom.com/share/86c0cb400db848c9be6ad8a2c812a62f
